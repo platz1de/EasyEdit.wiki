@@ -52,59 +52,60 @@ Performance Optimizations:
   - decreases saved chunks per operation from 25 to 9
 
 ## 2.0
+
 API4 support
 
 Note: The syntax and function of pattern has changes, please refer to the [documentation](https://github.com/platz1de/EasyEdit#patterns)
 
 New Features:
--	Improved Patterns
-o	Support for percentage notation
-o	differentiation between logical and classical patterns
--	Schematics
-o	McEdit Format (until Java 1.12.2)
-o	Sponge Format (Java 1.13+)
-o	Block translations, converting blocks from java to bedrock
--	“hand” argument, representing the current held block
--	revert actions of other players (//undo <target>; deactivatable via config)
+ - Improved Patterns
+  - Support for percentage notation
+  - differentiation between logical and classical patterns
+ - Schematics
+  - McEdit Format (until Java 1.12.2)
+  - Sponge Format (Java 1.13+)
+  - Block translations, converting blocks from java to bedrock
+ - “hand” argument, representing the current held block
+ - revert actions of other players (//undo <target>; deactivatable via config)
 
 Commands:
--	Clipboard:
-o	//loadschematic (//load) command, loading schematics from “schematics” directory in plugin_data directory
-o	//saveschematic (//save) command, saving current clipboard
-o	//rotate command
-o	//flip command
-o	//cut command
--	//noise command
--	//blockinfo command
--	//istack command
+ - Clipboard:
+  - //loadschematic (//load) command, loading schematics from “schematics” directory in plugin_data directory
+  - //saveschematic (//save) command, saving current clipboard
+  - //rotate command
+  - //flip command
+  - //cut command
+ - //noise command
+ - //blockinfo command
+ - //istack command
 
 Utility Improvements:
--	New blockparser allowing use of string ids like “red_wool”
-o	Legacy numeric ids are still supported
--	Inserting now ignores the same blocks as smoothing does (configurable via config)
--	Proper permission naming system
--	More tolerant pattern parser, allow use of spaces in most commands
--	//status command now shows memory consumption of edit thread
--	World generation is no longer handled differently, this allows support for custom generators depending on special properties
--	Patterns now report wrong usage directly
--	//center command is now async & undoable
--	Parameters like radius or thickness now allow use of floating point numbers
+ - New blockparser allowing use of string ids like “red_wool”
+  - Legacy numeric ids are still supported
+ - Inserting now ignores the same blocks as smoothing does (configurable via config)
+ - Proper permission naming system
+ - More tolerant pattern parser, allow use of spaces in most commands
+ - //status command now shows memory consumption of edit thread
+ - World generation is no longer handled differently, this allows support for custom generators depending on special properties
+ - Patterns now report wrong usage directly
+ - //center command is now async & undoable
+ - Parameters like radius or thickness now allow use of floating point numbers
 
 Bug Fixes:
--	Selection axe now works properly on mobile devices
--	Fix some potential data loss when passing chunk data
--	Fix some rounding faults causing selections to have unexpected behavior
--	Fix some crashes when trying to exceed world height limitations
--	Fix selection level being ignored in some cases
+ - Selection axe now works properly on mobile devices
+ - Fix some potential data loss when passing chunk data
+ - Fix some rounding faults causing selections to have unexpected behavior
+ - Fix some crashes when trying to exceed world height limitations
+ - Fix selection level being ignored in some cases
 
 Performance Optimizations:
--	Clipboard & History is now saved on the editing Thread directly, saving cost of transferring data
--	Add selection contexts, reducing checked blocks for commands like //center drastically
--	A ton of other tiny improvements
--	Tiles of selections now get split into pieces like blocks do
+ - Clipboard & History is now saved on the editing Thread directly, saving cost of transferring data
+ - Add selection contexts, reducing checked blocks for commands like //center drastically
+ - A ton of other tiny improvements
+ - Tiles of selections now get split into pieces like blocks do
 
 Internal Changes:
--	Complete rewrite of task structure, switching to a request-based thread
-o	Allows for way more customization of features 
--	Gave Config & Message files updating scripts allowing to update to newer versions without loosing settings
--	Tracking read & written block count for edits 
+ - Complete rewrite of task structure, switching to a request-based thread
+  - Allows for way more customization of features 
+ - Gave Config & Message files updating scripts allowing to update to newer versions without loosing settings
+ - Tracking read & written block count for edits 
