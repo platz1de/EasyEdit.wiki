@@ -51,7 +51,7 @@ Performance Optimizations:
 - Only save edited chunks & pass necessary ones between treads
   - decreases saved chunks per operation from 25 to 9
 
-## 2.0
+## v2.0
 
 API4 support
 
