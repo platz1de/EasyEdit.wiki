@@ -55,7 +55,7 @@ Performance Optimizations:
 
 API4 support
 
-Note: The syntax and function of pattern has changes, please refer to the [documentation](https://github.com/platz1de/EasyEdit#patterns)
+Note: The syntax and function of patterns has changed, please refer to the [documentation](https://github.com/platz1de/EasyEdit#patterns)
 
 New Features:
  - Improved Patterns
@@ -66,7 +66,7 @@ New Features:
   - Sponge Format (Java 1.13+)
   - Block translations, converting blocks from java to bedrock
  - “hand” argument, representing the current held block
- - revert actions of other players (//undo <target>; deactivatable via config)
+ - revert actions of other players (//undo \<target>; deactivatable via config)
 
 Commands:
  - Clipboard:
