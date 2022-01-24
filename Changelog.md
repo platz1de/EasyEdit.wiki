@@ -109,3 +109,6 @@ Internal Changes:
   - Allows for way more customization of features 
  - Gave Config & Message files updating scripts allowing to update to newer versions without loosing settings
  - Tracking read & written block count for edits 
+
+### v2.0.1
+ - Fixed a crash occurring when switching into a previously unloaded world
