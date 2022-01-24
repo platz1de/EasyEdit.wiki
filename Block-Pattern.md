@@ -1,6 +1,6 @@
 Block Patterns are basic blocks, they just consist out of the name of the block or its numeric ID
 
-Examples:
+Examples: <br>
 `stone` <br>
 `4` <br>
 `red_wool` <br>
