@@ -1,3 +1,3 @@
-[[Home|Home]] <br>
-[[Patterns|Patterns]]
-- [[Block Pattern|Block Pattern]]
+- [[Home|Home]] <br>
+- [[Patterns|Patterns]]
+  - [[Block Pattern|Block Pattern]]
