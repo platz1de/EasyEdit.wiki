@@ -1,0 +1,1 @@
+[Index](https://github.com/platz1de/EasyEdit/wiki)
