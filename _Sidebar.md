@@ -1,1 +1,2 @@
-[Index](https://github.com/platz1de/EasyEdit/wiki)
+[[Home|Home]]
+[[Patterns|Patterns]]
