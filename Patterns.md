@@ -1,1 +1,5 @@
-This wiki is still a WIP and not finished by any means
+Patterns define the blocks whiche are set during a edit task, as well as allowing the user to create complex condition sets to create their own type of tasks.
+
+Most basic type of patterns (probably what you are looking for)
+[[Block Pattern|Block-Pattern]]
+
