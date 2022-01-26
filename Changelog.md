@@ -114,7 +114,7 @@ Internal Changes:
  - Fixed a crash occurring when switching into a previously unloaded world
 
 ### v2.0.2
-- Fixed a bug causing spheres & cylinders being cut off at bigger diameters
-- Fixed sponge (or custom saved) schematics not being offset
-- Selected area is now displayed correctly when rejoining the server
+ - Fixed a bug causing spheres & cylinders being cut off at bigger diameters
+ - Fixed sponge (or custom saved) schematics not being offset
+ - Selected area is now displayed correctly when rejoining the server
 
