@@ -7,5 +7,6 @@
     [[Odd Pattern|Odd Pattern]] <br>
     [[Even Pattern|Even Pattern]]
     [[Checkblock Pattern|Checkblock Pattern]]
-
+    [[Above Pattern|Above Pattern]]
+    [[Around Pattern|Around Pattern]]
     </details>
