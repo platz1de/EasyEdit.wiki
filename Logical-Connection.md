@@ -7,9 +7,8 @@ If no pattern in the chain is valid, no blocks will be set, the target block sta
 
 This can be used with [[Logical Patterns|Logical Patterns]] to create your own kind of rules on how to set blocks: <br>
 For example if you want to replace all stone with grass and all other blocks to air, you can use <br>
-//set `block;stone(grass).air`
+//set `block;stone(grass).air` <br>
+In this example `block;stone(grass)` only applies to stone blocks, for all non-stone blocks, the chained pattern `air` is used.
 
-Chained constructs are executed from left to right until a valid block is found, otherwise the block will stay unaffected
-
-They can also be used with the default comma notation and are selected randomly, or in combination:
-stone,block;stone(dirt).grass,wool - Places either stone, wool or following the pattern described above
+This can also be used with the default comma notation:
+stone,90%block;stone(grass).air,wool - Places either stone, wool or following the pattern described above
