@@ -10,5 +10,5 @@ For example if you want to replace all stone with grass and all other blocks to 
 //set `block;stone(grass).air` <br>
 In this example `block;stone(grass)` only applies to stone blocks, for all non-stone blocks, the chained pattern `air` is used.
 
-This can also be used with the default comma notation:
+This can also be used with the default comma notation: <br>
 stone,90%block;stone(grass).air,wool - Places either stone, wool or following the pattern described above
