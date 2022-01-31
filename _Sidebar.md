@@ -11,4 +11,7 @@
     [[Not Pattern|Not Pattern]] <br>
     [[Odd Pattern|Odd Pattern]] <br>
     [[Even Pattern|Even Pattern]] <br>
+    [[Divisible Pattern|Divisible Pattern]] <br>
+    [[Wall Pattern|Wall Pattern]] <br>
+    [[Sides Pattern|Side Pattern]]
     </details>
