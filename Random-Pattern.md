@@ -8,7 +8,7 @@ Examples: <br>
 ## Weighted Patterns
 
 When one pattern should be more likely than another, the weighted notation can be used: <br>
-propability%pattern
+`propability%pattern`
 
 Example: <br> 
 `70%dirt,30%grass` - 70% chance for dirt, 30% chance for grass
