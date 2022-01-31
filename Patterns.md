@@ -4,5 +4,5 @@ Most basic type of patterns (probably what you are looking for) <br>
 [[Block Pattern|Block-Pattern]]
 
 Patterns can be chained together in different ways:
-- using commas to select a random one (see ][Random Pattern|Random Pattern]]
+- using commas to select a random one (see [[Random Pattern|Random Pattern]])
 
