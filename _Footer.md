@@ -1,1 +1,2 @@
-EasyEdit @platz1de
+EasyEdit @platz1de <br>
+[Download](https://poggit.pmmp.io/p/EasyEdit)
