@@ -6,4 +6,6 @@
   - <details><summary>[[Conditional Patterns|Conditional Patterns]] (expand)</summary>
     [[Odd Pattern|Odd Pattern]] <br>
     [[Even Pattern|Even Pattern]]
+    [[Checkblock Pattern|Checkblock Pattern]]
+
     </details>
