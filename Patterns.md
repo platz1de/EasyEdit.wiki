@@ -5,5 +5,5 @@ Most basic type of patterns (probably what you are looking for) <br>
 
 Patterns can be chained together in different ways:
 - using commas to select a random one (see [[Random Pattern|Random Pattern]])
-- using dots, allowing the creation of coplex logical connections (see [[Logical Connection|Logical Connection]]
+- using dots, allowing the creation of coplex logical connections (see [[Logical Connection|Logical Connection]])
 
