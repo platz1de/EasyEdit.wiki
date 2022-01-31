@@ -2,3 +2,4 @@
 - [[Patterns|Patterns]]
   - [[Block Pattern|Block Pattern]]
   - [[Random Pattern|Random Pattern]]
+  - [[Logical Connection|Logical Connection]]
