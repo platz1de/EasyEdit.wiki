@@ -7,3 +7,8 @@ Patterns can be chained together in different ways:
 - using commas to select a random one (see [[Random Pattern|Random Pattern]])
 - using dots, allowing the creation of coplex logical connections (see [[Logical Connection|Logical Connection]])
 
+## Nested Patterns
+Most patterns only work combined with other patterns. <br>
+Syntax: `pattern(childPattern)` <br>
+The child pattern is only executed if the pattern itself is valid
+
