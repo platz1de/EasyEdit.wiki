@@ -1,4 +1,4 @@
-The Random Pattern as it name suggests selects a random Pattern
+The Random Pattern as it name suggests selects a random Pattern. <br>
 The patterns are separated by a comma and can be used in any order
 
 Examples: <br>
