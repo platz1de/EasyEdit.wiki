@@ -4,9 +4,11 @@
   - [[Random Pattern|Random Pattern]]
   - [[Logical Connection|Logical Connection]]
   - <details><summary>[[Conditional Patterns|Conditional Patterns]] (expand)</summary>
+    [[Checkblock Pattern|Checkblock Pattern]] <br>
+    [[Above Pattern|Above Pattern]] <br>
+    [[Around Pattern|Around Pattern]] <br>
+    [[Below Pattern|Below Pattern]] <br>
+    [[Not Pattern|Not Pattern]] <br>
     [[Odd Pattern|Odd Pattern]] <br>
-    [[Even Pattern|Even Pattern]]
-    [[Checkblock Pattern|Checkblock Pattern]]
-    [[Above Pattern|Above Pattern]]
-    [[Around Pattern|Around Pattern]]
+    [[Even Pattern|Even Pattern]] <br>
     </details>
