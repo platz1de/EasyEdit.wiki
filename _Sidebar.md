@@ -5,4 +5,5 @@
   - [[Logical Connection|Logical Connection]]
   - <details><summary>[[Conditional Patterns|Conditional Patterns]] (expand)</summary>
     [[Odd Pattern|Odd Pattern]]
+    [[Even Pattern|Even Pattern]]
     </details>
