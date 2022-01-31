@@ -10,5 +10,6 @@ Patterns can be chained together in different ways:
 ## Nested Patterns
 Most patterns only work combined with other patterns. <br>
 Syntax: `pattern(childPattern)` <br>
-The child pattern is only executed if the pattern itself is valid
+The child pattern is only executed if the pattern itself is valid.
+[[List of Conditional Patterns|Conditional Patterns]]
 
