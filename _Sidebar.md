@@ -3,6 +3,6 @@
   - [[Block Pattern|Block Pattern]]
   - [[Random Pattern|Random Pattern]]
   - [[Logical Connection|Logical Connection]]
-  - <details><summary>[[Conditional Patterns|Conditional Patterns]] (click to expand)</summary>
+  - <details><summary>[[Conditional Patterns|Conditional Patterns]] (expand)</summary>
     [[Odd Pattern|Odd Pattern]]
     </details>
