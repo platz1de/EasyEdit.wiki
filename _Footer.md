@@ -1,1 +1,2 @@
-[Download @ poggit](https://poggit.pmmp.io/p/EasyEdit)
+[Download](https://poggit.pmmp.io/p/EasyEdit)
+[Data files](https://github.com/platz1de/EasyEdit-Data)
