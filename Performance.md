@@ -1,4 +1,4 @@
-EasyEdit performs all actions async, this means that no matter what you are editing, your server runs like normal while EasyEdit is just doin it's thing in the background with no lag at all.
+EasyEdit performs all actions async, this means that no matter what you are editing, your server runs like normal while EasyEdit is just doing it's thing in the background with no lag at all.
 
 ## Speed
 EasyEdit places around 450k blocks per second under optimal conditions. <br>
