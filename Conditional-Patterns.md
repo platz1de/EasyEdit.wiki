@@ -8,7 +8,8 @@ Pattern | Description
 ---|---
 [[block;\<block>(patterns)\|Checkblock Pattern]] | Executes Patterns if the block is the same as the specified block (like in //replace)
 [[above;\<block>(patterns)\|Above Pattern]] | Executes Patterns if the block is above the specified block
-[[around;\<block>(patterns)\|Around Pattern]] | Executes Patterns if the block is next to the specified block
+[[around;\<block>(patterns)\|Around Pattern]] | Executes Patterns if the block is next to the specified block in horizontal direction
+[[horizontal;\<block>(patterns)\|Horizontal Pattern]] | Executes Patterns if the block is next to the specified block
 [[below;\<block>(patterns)\|Below Pattern]] | Executes Patterns if the block is below the specified block
 [[not(condition(patterns))\|Not Pattern]] | Executes Patterns of next Pattern is false (only works when nested)
 [[odd;\[x];\[y];\[z](patterns)\|Odd Pattern]] | Executes Patterns if the block is at odd coordinates at x, y and z Axis, the x, y and z can be left out (only given ones will be checked)
