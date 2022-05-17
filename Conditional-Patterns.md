@@ -7,6 +7,7 @@ patterns - children patterns, can be separated by a comma
 Pattern | Description
 ---|---
 [[block;\<block>(patterns)\|Checkblock Pattern]] | Executes Patterns if the block is the same as the specified block (like in //replace)
+[[solid(patterns)\|Solid Pattern]] | Executes Patterns if the block is not an air-like block (ignored in config)
 [[above;\<block>(patterns)\|Above Pattern]] | Executes Patterns if the block is above the specified block
 [[around;\<block>(patterns)\|Around Pattern]] | Executes Patterns if the block is next to the specified block in horizontal direction
 [[horizontal;\<block>(patterns)\|Horizontal Pattern]] | Executes Patterns if the block is next to the specified block
@@ -18,3 +19,4 @@ Pattern | Description
 [[walls;\[thickness\](patterns)\|Wall Pattern]] | Executes Patterns if the block is one of the walls of the selection
 [[sides;\[thickness\](patterns)\|Side Pattern]] | Executes Patterns if the block is one of the sides of the selection (walls + bottom and top)
 [[center(patterns)\|Center Pattern]] | Executes Patterns if the block is in the center of the selection
+[[embed;\<block>(patterns)\|Embed Pattern]] | Executes Patterns if the block is around a higher specified block
