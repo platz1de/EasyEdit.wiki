@@ -1,6 +1,6 @@
 - [[Home]] <br>
-- [[Translations]] <br>
-- [[Performance]] <br>
+  - [[Translations]] <br>
+  - [[Performance]] <br>
 - [[Patterns]]
   - [[Block Pattern]]
   - [[Random Pattern]]
