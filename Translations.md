@@ -1,3 +1,8 @@
+# Language Status
+None outdated :)
+
+
+# Translate
 If you want to translate EasyEdit to your language, please follow the instructions below
 
 Current language files can be found [[here|https://github.com/platz1de/EasyEdit/tree/dev/resources/lang]]
