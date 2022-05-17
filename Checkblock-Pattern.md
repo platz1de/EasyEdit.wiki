@@ -10,5 +10,5 @@ Example: <br>
 `block;stone(...)` - Allows all types of stone<br>
 `block;#stone(...)` - Only allows stone itself
 
-If "solid" is used as block, only non-nature blocks are affected (WARNING: Contrary to the name, this does not mean the block is solid). <br>
+If "solid" is used as block, only non-nature blocks are affected <br>(WARNING: Contrary to the name, this does not mean the block is solid). <br>
 These blocks can be configured in the config (normally everything except leaves, fluids & plants)
