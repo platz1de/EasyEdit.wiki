@@ -1,6 +1,6 @@
 Checks if the block at the current position is above a block of the given type (block below is checked)
 
-See [[Checkblock Pattern]] for more Information
+See [[Checkblock Pattern]] for more information
 
 Examples:
 `block;red_wool(...)` - Checks if the block below is red wool
