@@ -6,6 +6,9 @@ Examples:<br>
 
 Some blocks like `stone` or `wool` always are intepreted as a group (they don't have a clear differentiation), if you only want stone and not stone-like blocks (granite and diorite) to be affected add a "#" infront of the block
 
-Example:
+Example: <br>
 `block;stone(...)` - Allows all types of stone<br>
 `block;#stone(...)` - Only allows stone itself
+
+If "solid" is used as block, only non-nature blocks are affected (WARNING: Contrary to the name, this does not mean the block is solid). <br>
+These blocks can be configured in the config (normally everything except leaves, fluids & plants)
