@@ -14,5 +14,6 @@ Pattern | Description
 [[odd;\[x];\[y];\[z](patterns)\|Odd Pattern]] | Executes Patterns if the block is at odd coordinates at x, y and z Axis, the x, y and z can be left out (only given ones will be checked)
 [[even;\[x];\[y];\[z](patterns)\|Even Pattern]] | Executes Patterns if the block is at even coordinates (see odd for more info)
 [[divisible;\<number>;\[x];\[y];\[z](patterns)\|Checkblock Pattern]] | Executes Patterns if the block is at coordinates which are divisible by the given number (see odd for more info)
-[[walls;\[thickness\](patterns)\|Wall Pattern]] | Executes Patterns if the block is one of the walls of the selections
-[[sides;\[thickness\](patterns)\|Side Pattern]] | Executes Patterns if the block is one of the sides of the selections (walls + bottom and top)
+[[walls;\[thickness\](patterns)\|Wall Pattern]] | Executes Patterns if the block is one of the walls of the selection
+[[sides;\[thickness\](patterns)\|Side Pattern]] | Executes Patterns if the block is one of the sides of the selection (walls + bottom and top)
+[[center(patterns)\|Center Pattern]] | Executes Patterns if the block is in the center of the selection
