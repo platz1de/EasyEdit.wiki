@@ -1,9 +1,9 @@
-- [[Home|Home]] <br>
-- [[Patterns|Patterns]]
-  - [[Block Pattern|Block Pattern]]
-  - [[Random Pattern|Random Pattern]]
-  - [[Logical Connection|Logical Connection]]
-  - <details><summary>[[Conditional Patterns|Conditional Patterns]] (expand)</summary>
+- [[Home]] <br>
+- [[Patterns]]
+  - [[Block Pattern]]
+  - [[Random Pattern]]
+  - [[Logical Connection]]
+  - <details><summary>[[Conditional Patterns]] (expand)</summary>
     [[Checkblock Pattern]] <br>
     [[Above Pattern]] <br>
     [[Around Pattern]] <br>
