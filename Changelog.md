@@ -1,14 +1,14 @@
 # Changelogs
-## v1.0
+## v1.0 - 16 May 2021
 ### Initial release 
-### v1.0.1
+### v1.0.1 - 23 May 2021 
 - Fix selections being active in different levels
   - this produced problems when loading chunks
 - Fix undo in non-default levels
 - Fix move on chunk borders
 - Fix crash when editing levels depending on ItemFactory
 
-## v1.1
+## v1.1 - 25 Jul 2021 
 New Features:
 - cylinders
   - hollow cylinders
@@ -51,7 +51,7 @@ Performance Optimizations:
 - Only save edited chunks & pass necessary ones between treads
   - decreases saved chunks per operation from 25 to 9
 
-## v2.0
+## v2.0 - 06 Dec 2021 
 
 API4 support
 
@@ -110,14 +110,14 @@ Internal Changes:
  - Gave Config & Message files updating scripts allowing to update to newer versions without loosing settings
  - Tracking read & written block count for edits 
 
-### v2.0.1
+### v2.0.1 - 01 Jan 2022 
  - Fixed a crash occurring when switching into a previously unloaded world
 
-### v2.0.2
+### v2.0.2 - 26 Jan 2022
  - Fixed a bug causing spheres & cylinders being cut off at bigger diameters
  - Fixed sponge (or custom saved) schematics not being offset
  - Selected area is now displayed correctly when rejoining the server
 
-### v2.0.3
+### v2.0.3 - 25 Feb 2022
  - Fixed deletion of tiles around big editing tasks
  - Fixed some pattern usage messages not being sent
