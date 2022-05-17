@@ -1,6 +1,7 @@
 # Language Status
 None outdated :)
 
+New languages would be appreciated (curently only english, german and japanese available)
 
 # Translate
 If you want to translate EasyEdit to your language, please follow the instructions below
