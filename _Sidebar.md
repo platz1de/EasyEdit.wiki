@@ -1,5 +1,6 @@
 - [[Home]] <br>
   - [[Translations]] <br>
+  - [[Changelog]] <br>
   - [[Performance]] <br>
 - [[Patterns]]
   - [[Block Pattern]]
