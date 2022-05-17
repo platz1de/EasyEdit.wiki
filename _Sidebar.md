@@ -1,4 +1,5 @@
 - [[Home]] <br>
+- [[Performance]] <br>
 - [[Patterns]]
   - [[Block Pattern]]
   - [[Random Pattern]]
