@@ -1,6 +1,6 @@
 If you want to translate EasyEdit to your language, please follow the instructions below
 
-Current language files can be found [[https://github.com/platz1de/EasyEdit/tree/dev/resources/lang | here]]
+Current language files can be found [[https://github.com/platz1de/EasyEdit/tree/dev/resources/lang|here]]
 
 ### Updating an existing language
 1. Fork the repository (Please use the "dev" branch)
