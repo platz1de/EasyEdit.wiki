@@ -5,4 +5,4 @@ Examples:<br>
 
 Note: the center of some structures are not what you might expect<br>
 - center of cylinders is at the bottom, not at the vertical center
-- center block count of cubes can range from 1 to 8
+- center block count of cuboids can range from 1 to 8
