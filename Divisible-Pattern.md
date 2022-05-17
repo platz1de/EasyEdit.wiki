@@ -1,6 +1,6 @@
 Checks if the given coordinates are divisible through the selected number on the selected axis. <br>
 
 Examples: <br>
-`divisible;x(...)` - checks if x-Coordinate is odd <br>
-`divisible;y;z(...)`- checks if y-Coordinate AND z-Coordinate is odd <br>
-`divisible;x(odd;z(black_wool).white_wool).odd;z(white_wool).black_wool` - A 2d checkers pattern
+`divisible;2;x(...)` - checks if x-Coordinate is even <br>
+`divisible;16;x;z(...)`- checks if x-Coordinate AND z-Coordinate are divisible through 16 (sets blocks at each chunks 0;0 coordinate)<br>
+`divisible;16;x;y;z(...)`- checks if x, y AND z-Coordinate are divisible through 16 (sets blocks at each subchunks 0;0 coordinate)<br>
