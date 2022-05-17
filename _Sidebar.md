@@ -1,4 +1,5 @@
 - [[Home]] <br>
+- [[Translate]] <br>
 - [[Performance]] <br>
 - [[Patterns]]
   - [[Block Pattern]]
