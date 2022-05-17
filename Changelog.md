@@ -118,3 +118,6 @@ Internal Changes:
  - Fixed sponge (or custom saved) schematics not being offset
  - Selected area is now displayed correctly when rejoining the server
 
+### v2.0.3
+ - Fixed deletion of tiles around big editing tasks
+ - Fixed some pattern usage messages not being sent
