@@ -4,4 +4,4 @@ See [[Checkblock Pattern]] for more information
 
 Examples:
 `block;red_wool(...)` - Checks if the block below is red wool
-`block;wool(...)` - Checks if the block bwlow is any type of wool (allows all colors)
+`block;wool(...)` - Checks if the block below is any type of wool (allows all colors)
