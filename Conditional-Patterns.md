@@ -17,6 +17,6 @@ Pattern | Usage | Description
 [[Even Pattern]] | even;\[x];\[y];\[z](patterns) | Executes Patterns if the block is at even coordinates (see odd for more info)
 [[Checkblock Pattern]] | divisible;\<number>;\[x];\[y];\[z](patterns) | Executes Patterns if the block is at coordinates which are divisible by the given number (see odd for more info)
 [[Wall Pattern]] | walls;\[thickness\](patterns) | Executes Patterns if the block is one of the walls of the selection
-[[Side Pattern]] | sides;\[thickness\](patterns) | Executes Patterns if the block is one of the sides of the selection (walls + bottom and top)
+[[Sides Pattern]] | sides;\[thickness\](patterns) | Executes Patterns if the block is one of the sides of the selection (walls + bottom and top)
 [[Center Pattern]] | center(patterns) | Executes Patterns if the block is in the center of the selection
 [[Embed Pattern]] | embed;\<block>(patterns) | Executes Patterns if the block is around a higher specified block
