@@ -7,6 +7,7 @@ patterns - children patterns, can be separated by a comma
 Pattern | Usage | Description
 ---|---|---
 [[Checkblock Pattern]] | block;\<block>(patterns) | Executes Patterns if the block is the same as the specified block (like in //replace)
+[[Solid Block]] | solid(patterns) | Executes Patterns if the block is a non-nature block
 [[Above Pattern]] | above;\<block>(patterns) | Executes Patterns if the block is above the specified block
 [[Around Pattern]] | around;\<block>(patterns) | Executes Patterns if the block is next to the specified block in horizontal direction
 [[Horizontal Pattern]] | horizontal;\<block>(patterns) | Executes Patterns if the block is next to the specified block
