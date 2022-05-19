@@ -8,6 +8,7 @@
   - [[Logical Connection]]
   - <details><summary>[[Conditional Patterns]] (expand)</summary>
     [[Checkblock Pattern]] <br>
+    [[Solid Pattern]] <br>
     [[Above Pattern]] <br>
     [[Around Pattern]] <br>
     [[Horizontal Pattern]] <br>
