@@ -7,3 +7,5 @@ Examples: <br>
 `stone:1` <br>
 
 The keyword "hand" represents the block you hold in your hand (or air for items/nothing) and can be used like normal blocks
+
+Note: Leaves are always non-decaying by default, use `#leaves` to set decaying ones
