@@ -129,3 +129,81 @@ Released on 26 Jan 2022
 Released on 25 Feb 2022
  - Fixed deletion of tiles around big editing tasks
  - Fixed some pattern usage messages not being sent
+
+## v2.1
+New Features:
+ - Tile support for schematics
+   - Containers including items with custom names/lores
+   - Support for mobheads & shulker boxes
+   - Works with java world edit
+ - Flicker-free setting
+   - only for smaller selections
+ - Added a translation system
+   - Currently supports English, German & Japanese (~ yuko fuyutsuki)
+   - [https://github.com/platz1de/EasyEdit/blob/dev/resources/lang/TRANSLATE.md](Help translate)
+
+Minor Features:
+ - Support for plugins adding new blocks (if properly registered to pmmp)
+ - Option to remap commands autocompleted by minecraft (start with thee slashes..)
+ - Implemented gravity pattern
+   - gravity option for brushes
+ - Implemented a paste brush
+ - Added a horizontal pattern
+ - Implemented an embed pattern
+ - Improved smoothing
+   - better handling of floating objects
+   - not creating any floating nature elements
+   - no air pockets underwater
+   - NOTE: Normal smooth pattern was removed
+ - stacking / moving now gets split like all other tasks
+
+Commands:
+ - //fill command
+ - //drain command
+ - //overlay command
+ - //line command
+   - Direct line to given coordinates
+   - //line find command
+ - //view command
+ - //builderrod command
+ - //commands command
+ - //pastestates command (pastes everything)
+ - //wand command
+   - default wooden axe still works
+
+Utility Improvements:
+ - All blocks can now be made static using # (static blocks are not counted as a group)
+ - Added a center argument to //copy command
+ - //replace now replaces all solid blocks by default
+ - Implemented support for relative & directional coordinates (~ ~10 ~ / ^ ^10 ^)
+ - Brushes now work through water & underwater
+ - Leaves no longer decay when set
+ - Most commands now accept directional arguments ("up", "north"...)
+   - if none is given facing direction will be used
+ - Brushes now save whichever item was in the hand when creating them
+ - Task progress is now a lot more accurate
+ - Tool cooldown can now be configured
+
+Bug Fixes:
+ - Benchmarks now actually set a 3d-checkers pattern
+ - Fix a rare occasion where the thread would freeze the server
+ - Fixed crashes when data couldn't be loaded
+ - Hand pattern now works with all items
+ - Fix crash when using non-numeric weight or weight without a pattern
+ - Fixed crash when using patterns with insufficient arguments
+ - Fixed wall pattern missing a side of cubes
+ - Fixed thread waiting for already sent data ~ JavierLeon9966
+ - Fixed a bug causing thread to repeatedly crash
+ - Patterns without closing brackets now throw an error
+ - Fix brushes crashing the server when created with invalid patterns
+ - Fixed schematics generating with duplicate palette entries
+ - Deleting the data directory now doesn't crash the server
+ - Fix crash when raycasting fails
+
+Internal Changes:
+ - datafiles are now shipped with the plugin
+   - full usage without an internet connection
+   - downloaded files are cached to save bandwidth
+ - chunks now get cached instead of being loaded repeatedly
+ - Improved chunk handling by a lot
+ - Most magic arguments were changed to actual parameters, improving error handling
