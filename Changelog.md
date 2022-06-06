@@ -142,7 +142,7 @@ New Features:
    - only for smaller selections
  - Added a translation system
    - Currently supports English, German & Japanese (~ yuko fuyutsuki)
-   - [https://github.com/platz1de/EasyEdit/blob/dev/resources/lang/TRANSLATE.md](Help translate)
+   - [Help translate](https://github.com/platz1de/EasyEdit/blob/dev/resources/lang/TRANSLATE.md)
 
 Minor Features:
  - Support for plugins adding new blocks (if properly registered to pmmp)
