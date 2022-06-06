@@ -131,6 +131,8 @@ Released on 25 Feb 2022
  - Fixed some pattern usage messages not being sent
 
 ## v2.1
+Pending review
+
 New Features:
  - Tile support for schematics
    - Containers including items with custom names/lores
