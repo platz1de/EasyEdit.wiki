@@ -131,7 +131,7 @@ Released on 25 Feb 2022
  - Fixed some pattern usage messages not being sent
 
 ## v2.1
-Pending review
+Released on 18 Jun 2022
 
 New Features:
  - Tile support for schematics
