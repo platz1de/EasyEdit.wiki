@@ -8,4 +8,9 @@ Examples: <br>
 
 The keyword "hand" represents the block you hold in your hand (or air for items/nothing) and can be used like normal blocks
 
-Note: Leaves are always non-decaying by default, use `#leaves` to set decaying ones
+To add extra data you can also specify full or partial blockstates from bedrock or java edition:
+`leaves[persistent_bit=false]` or `oak_leaves[persistence=fase]` - Set dacaying leaves
+`sea_pickle[pickles=4]` - Place 4 sea pickles per block
+`bamboo[age=1,leaves=large]` - Place thick bamboo blocks with leaves on it
+
+To obtain a blockstate you can use the block info stick (//blockinfo)
