@@ -23,7 +23,7 @@ When using block tags as a mask (e.g. //replace command), all related blocks are
 Block tags should always be prefixed with a `#` (blocks with these names take priority).
 
 Examples: <br>
-`//set #wool` - set random wool blocks
+`//set #wool` - set random wool blocks <br>
 `//replace #ores stone` - replace all types of ores
 
 List of all supported block tags:
