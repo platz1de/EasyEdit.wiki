@@ -20,6 +20,12 @@ To obtain a blockstate you can use the block info stick (//blockinfo)
 Additionally to normal blocks, tags are supported. These always represent related blocks (e.g. `wool` for all different wool colors). <br>
 When using block tags as a mask (e.g. //replace command), all related blocks are affected. If it is used with a setting command, a random state is selected for every block.
 
+Block tags should always be prefixed with a `#` (blocks with these names take priority).
+
+Examples: <br>
+`//set #wool` - set random wool blocks
+`//replace #ores stone` - replace all types of ores
+
 List of all supported block tags:
 - `acacia_logs`
 - `all_signs`
