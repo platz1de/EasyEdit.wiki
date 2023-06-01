@@ -215,7 +215,7 @@ Released on 05 Aug 2022
 - Tiles are now properly removed when their blocks are replaced
 - Fixed a crash related to smoothing near world limitations
 
-# v3.0.0
+## v3.0
 Released on 01 Jun 2023
 API5 support
 
