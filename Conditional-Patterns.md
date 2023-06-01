@@ -9,8 +9,6 @@ Pattern | Usage | Description
 [[Checkblock Pattern]] | block;\<block>(patterns) | Executes Patterns if the block is the same as the specified block (like in //replace)
 [[Solid Pattern]] | solid(patterns) | Executes Patterns if the block is a non-nature block
 [[Above Pattern]] | above;\<block>(patterns) | Executes Patterns if the block is above the specified block
-[[Around Pattern]] | around;\<block>(patterns) | Executes Patterns if the block is next to the specified block in horizontal direction
-[[Horizontal Pattern]] | horizontal;\<block>(patterns) | Executes Patterns if the block is next to the specified block
 [[Below Pattern]] | below;\<block>(patterns) | Executes Patterns if the block is below the specified block
 [[Not Pattern]] | not(condition(patterns)) | Executes Patterns of next Pattern is false (only works when nested)
 [[Odd Pattern]] | odd;\[x];\[y];\[z](patterns) | Executes Patterns if the block is at odd coordinates at x, y and z Axis, the x, y and z can be left out (only given ones will be checked)
