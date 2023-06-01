@@ -1,7 +1,7 @@
 # Language Status
 None outdated :)
 
-New languages would be appreciated ([see available languages|https://github.com/platz1de/EasyEdit/tree/dev/resources/lang])
+New languages would be appreciated ([[see available languages|https://github.com/platz1de/EasyEdit/tree/dev/resources/lang]])
 
 # Translate
 If you want to translate EasyEdit to your language, please follow the instructions below
