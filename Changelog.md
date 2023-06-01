@@ -209,3 +209,114 @@ Internal Changes:
  - chunks now get cached instead of being loaded repeatedly
  - Improved chunk handling by a lot
  - Most magic arguments were changed to actual parameters, improving error handling
+
+### v2.1.1
+Released on 05 Aug 2022
+- Tiles are now properly removed when their blocks are replaced
+- Fixed a crash related to smoothing near world limitations
+
+# v3.0.0
+Released on 01 Jun 2023
+API5 support
+
+New Features:
+- Improved block parser
+	- Now accepts block states (full or partial, auto-completion included)
+	- Full support for java block states
+- Block tags
+	- Allows to affect a group of similar blocks (e.g. all logs)
+	- Can be used to set random variants (//set #wool)
+- Command Flags
+	- Allows to specify more options for commands (see the command usages for more information)
+
+Minor Features:
+- Added movement related commands
+	- //thru command
+	- //unstuck command
+	- //up command
+- Added more pasting options
+	- //merge command
+	- //rpaste command
+	- flag for options above
+- Added generation commands for cubes
+	- //cube command
+	- //hcube command
+- Improved support for java <-> bedrock conversion
+	- Data files are now specific for your pocketmine version
+	- Improved handling of unknown blocks to allow partial conversion
+	- Implemented item conversion
+		- Also converts display properties (name, lore, enchantments)
+	- Added support for new tile data:
+		- Bells
+		- Note Blocks & Jukeboxes
+		- Flower Pots
+		- Beds & Banners
+- New Languages
+	- Vietnamese ~NhanAZ
+	- Indonesian ~Kylan1940
+
+Utility Improvements:
+- Execution Time now includes all time spent on the task
+	- previously it only included the time spent setting blocks
+- Cancelling someones task now notifies them
+- Improved error handling
+	- Server no longer crashes due to a world being invalid
+	- Detect broken block states in config
+- All commands now accept parameters case-insensitive
+- Improved handling of utility blocks
+	- Selection outlines should now show way more reliably
+	- Selection outlines now show up after teleporting
+	- //view block now automatically disappears when moving
+- Added option for count command to show block states
+	- Use -d flag to show block states
+- Improved benchmarks
+	- Added option to keep benchmarked world after completing (use -keep flag)
+	- Increased benchmark size
+	- Allow cancelling benchmarks
+
+Removed features relying on old chunk loading system
+- around & horizontal pattern
+- embed pattern
+
+Bug Fixes:
+- Fixed random patterns not working
+- Fixed brush cooldown affecting all players
+- Fixed crash when pasting tiles outside of world boundaries
+- Fixed undo of expanding tasks not being complete
+- Task results now properly report all the time (even when cancelled)
+- Fixed minor synchronization issues
+- Fixed crash when moving blocks outside of world boundaries
+- Requesting unknown blocks no longer causes invalid blocks to be placed
+- Fixed some cases where an internal EasyEdit crash would affect the main thread
+- Fix tiles being written multiple times when pasting
+- Fixed possibility for edit thread to enter a crash loop
+- Report invalid player names in commands instead of crashing
+- Fixed crash when using line command without specifying a mode
+- Fixed crash when using an empty legacy pattern
+- Fixed wall pattern being offset by two blocks in southern direction
+
+Performance Improvements:
+- Chunks are now loaded on the fly
+	- This drastically reduces the amount of time tasks take to execute
+	- Allowed chunks to be executed in any order
+- Only actual needed chunks are loaded
+	- e.g. when setting a large sphere, chunks outside of the sphere are no longer loaded
+- Huge improvements to performance of some specialized tasks
+	- moving and stacking tasks now load chunks in a much more efficient order
+	- Line tasks no longer save all blocks to be set in a list
+	- Pasting now ignores empty chunks altogether
+	- Cutting is now executed in a single step (Chunks no longer need to be loaded twice)
+	- Loading schematics has an about 90% reduced memory footprint
+		- Only the compressed schematic is loaded into memory and decompressed on the fly
+- Added some caches for frequent calculations
+	- All needed block states are being loaded from the main thread on server startup
+	- Loading McEdit schematics no longer loads block states every time
+- Undoing data is no longer copied for every edited piece
+
+Internal Changes:
+- Switched to a promise based task system
+	- Allows third party plugins to easily hook into task execution
+- Implemented own vector system
+	- This allows for more flexibility and reliability when working around world boundaries
+- Api is now independent from player instances
+- Chunks are now edited on a one by one basis instead of splitting the selection into smaller parts
